@@ -1,5 +1,5 @@
-# Your Project's Title...
-Your project's description...
+# MCMATT - EDS site
+This is MCMATT EDS project, forked from Adobe EDS boilerplate
 
 ## Environments
 - Preview: https://main--eds--mckmatt.aem.page/
